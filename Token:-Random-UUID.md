@@ -8,11 +8,11 @@
 
 Flavors of UUID
 ===
-to do
+UUID stands for universally unique identifier.It  represents a 128-bit value.
 
 Usecases of UUID
 ===
-to do
+The chance that generated UUIDs will duplicate is almost zero. It is used when you dont want some other system to generate unique identifier for you(primary keys in tables for example),or when dealing with multiple components and afraid of generating non unique ids.UUID can solve above problems.
 
 
 Using `${RANDOM.UUID}`
