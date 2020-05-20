@@ -24,8 +24,8 @@ sample step:
 ***
 ```JavaScript
 
-{
-      "name": "random_number",
+ {
+      "name": "uuid",
       "url": "/posts",
       "operation": "POST",
       "request": {
@@ -36,13 +36,13 @@ sample step:
           "posts": [
             {
               "title": "title1",
-              "body": "${RANDOM.NUMBER}",
-              "userId": "${RANDOM.NUMBER}"
+              "body": "${RANDOM.UUID}",
+              "userId": "${RANDOM.UUID}"
             },
             {
               "title": "title2",
-              "body": "${RANDOM.NUMBER}",
-              "userId": "${RANDOM.NUMBER}"
+              "body": "${RANDOM.UUID}",
+              "userId": "${RANDOM.UUID}"
             }
           ]
         }
@@ -54,11 +54,89 @@ sample step:
       }
     },
 ```
+when `RANDOM.UUID` placeholders are replaced with uuids, we get:
 
+```JavaScript
+request:
+{
+  "headers" : {
+    "Content-Type" : "application/json;charset=UTF-8"
+  },
+  "body" : {
+    "posts" : [ {
+      "title" : "title1",
+      "body" : "a6239590-1f0b-4335-b2c7-946c97a2c2fd",
+      "userId" : "54858c89-b884-4f8d-96fe-6e1564c3e18d"
+    }, {
+      "title" : "title2",
+      "body" : "31fe7508-5564-466a-a6d1-1ae78f06e445",
+      "userId" : "1a510358-654c-4005-88c6-7adbee901e44"
+    } ]
+  }
+}
+
+
+```
 
 Using `${RANDOM.UUID.FIXED}`
 ===
-todo
+sample step:
+
+***
+
+```JavaScript
+ {
+      "name": "uuid_fixed",
+      "url": "/posts",
+      "operation": "POST",
+      "request": {
+        "headers": {
+          "Content-Type": "application/json;charset=UTF-8"
+        },
+        "body": {
+          "posts": [
+            {
+              "title": "title3",
+              "body": "${RANDOM.UUID.FIXED}",
+              "userId": "${RANDOM.UUID.FIXED}"
+            },
+            {
+              "title": "title4",
+              "body": "${RANDOM.UUID.FIXED}",
+              "userId": "${RANDOM.UUID.FIXED}"
+            }
+          ]
+        }
+      },
+      "assertions": {
+        "status": 201
+      }
+    },
+
+```
+After `RANDOM.UUID.FIXED` are replaced with fixed uuids, we get  
+
+```JavaScript
+request:
+{
+  "headers" : {
+    "Content-Type" : "application/json;charset=UTF-8"
+  },
+  "body" : {
+    "posts" : [ {
+      "title" : "title3",
+      "body" : "8807947f-3082-47fa-a100-e7b1cfbc4c79",
+      "userId" : "8807947f-3082-47fa-a100-e7b1cfbc4c79"
+    }, {
+      "title" : "title4",
+      "body" : "8807947f-3082-47fa-a100-e7b1cfbc4c79",
+      "userId" : "8807947f-3082-47fa-a100-e7b1cfbc4c79"
+    } ]
+  }
+}
+
+```
+As we can see in case of fixed one, all uuids are the same within the step.
 
 Conclusion
 ===
