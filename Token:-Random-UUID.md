@@ -17,7 +17,43 @@ The chance that generated UUIDs will duplicate is almost zero. It is used when y
 
 Using `${RANDOM.UUID}`
 ===
-todo
+sample step:
+
+
+
+***
+```JavaScript
+
+{
+      "name": "random_number",
+      "url": "/posts",
+      "operation": "POST",
+      "request": {
+        "headers": {
+          "Content-Type": "application/json;charset=UTF-8"
+        },
+        "body": {
+          "posts": [
+            {
+              "title": "title1",
+              "body": "${RANDOM.NUMBER}",
+              "userId": "${RANDOM.NUMBER}"
+            },
+            {
+              "title": "title2",
+              "body": "${RANDOM.NUMBER}",
+              "userId": "${RANDOM.NUMBER}"
+            }
+          ]
+        }
+      },
+
+      "assertions": {
+        "status": 201
+
+      }
+    },
+```
 
 
 Using `${RANDOM.UUID.FIXED}`
