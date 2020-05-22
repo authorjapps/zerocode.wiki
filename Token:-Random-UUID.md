@@ -140,7 +140,7 @@ As we can see in case of fixed one, all uuids are the same within the step.
 
 Conclusion
 ===
-todo - Provide the link to a "Hello World" test scenario which an end user can see-in-action ie a working code
+Visit the Zerocode "Hello World" repo for a [UUID working example and usage(click)](https://github.com/authorjapps/zerocode-hello-world/blob/master/src/test/resources/helloworld_uuid/hello_world_uuid.json)
 
 
 Available since
