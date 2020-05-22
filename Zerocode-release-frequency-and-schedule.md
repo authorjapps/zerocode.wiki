@@ -7,7 +7,7 @@ Tentative dates
 |Date           |Release Type       |      Status|
 | ------------- |:-------------:|:-----:|
 | 2020-02-21      | Minor release |Done|
-| 2020-05-21      | Minor release |In progress |
+| 2020-05-21      | Minor release |Done|
 | 2020-08-21      | Minor release | |
 | 2020-11-21      | Minor release | |
 | 2021-02-21      | **Major** release | |
