@@ -12,10 +12,15 @@ Sample CLI
 mvn archetype:generate \
 -DarchetypeGroupId=org.jsmart \
 -DarchetypeArtifactId=zerocode-maven-archetype \
--DarchetypeVersion=1.3.20-SNAPSHOT \
+-DarchetypeVersion=1.3.20 \
 -DgroupId=com.myproject \
 -DartifactId=my-api-testing \
 -Dversion=1.0.0-SNAPSHOT
+
+Note:
+Use the latest version instead of "1.3.20" if available. Check the release notes.
+Release note link: https://github.com/authorjapps/zerocode/releases
+
 ``` 
 OLD version:
 ```java
