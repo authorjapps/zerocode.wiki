@@ -8,7 +8,15 @@
 
 Flavors of UUID
 ===
-UUID stands for universally unique identifier.It  represents a 128-bit value.
+UUID stands for a universally unique identifier.
+e.g.
+`8807947f-3082-47fa-a100-e7b1cfbc4c79`
+
+Zerocode supports the following flavours of UUID
+- RANDOM.UUID
+  - Random for every scenario and random inside a scenario if used more than once
+- RANDOM.UUID.FIXED
+  - Random for every scenario and fixed inside a scenario if used more than once
 
 Usecases of UUID
 ===
