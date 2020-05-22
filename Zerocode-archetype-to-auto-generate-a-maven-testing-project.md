@@ -29,15 +29,6 @@ $ mvn archetype:generate -DarchetypeGroupId=zerocode.archetype -DarchetypeArtifa
 
 <img width="916" alt="Green Test" src="https://user-images.githubusercontent.com/12598420/67926647-6a6e3700-fbae-11e9-8d65-755e9820fb57.png">
 
-Commands
-===
-To install the `archetype` locally in your laptop:
-### Step 1)
-1. Navigate to `zerocode-maven-archetype` on your machine. 
-1. Run `mvn install` from this directory
-
-This generates `zerocodeArchetype-1.0-SNAPSHOT.jar`, which is then used for generating the new ready-made project.
-![image](https://user-images.githubusercontent.com/12598420/68037188-199a3380-fcbf-11e9-9af5-d7c150b84ddc.png)
 
 ### Step 2)    
 To generate a new archetype-based project:
@@ -45,26 +36,27 @@ To generate a new archetype-based project:
 > _e.g. a brand new folder or a new git repo._
 
 1. Run 
-```
-    "mvn archetype:generate 
-    -DarchetypeGroupId=zerocode.archetype
-    -DarchetypeArtifactId=zerocodeArchetype 
-    -DarchetypeVersion=1.0-SNAPSHOT 
-    -DgroupId=com.myproject 
-    -DartifactId=zerocodeArchetypeTest"
-```
+```bash
+mvn archetype:generate \
+-DarchetypeGroupId=org.jsmart \
+-DarchetypeArtifactId=zerocode-maven-archetype \
+-DarchetypeVersion=1.3.20 \
+-DgroupId=com.myproject \
+-DartifactId=my-api-testing \
+-Dversion=1.0.0-SNAPSHOT
+```     
     
 2. The generic command format is:
 ```
     "mvn archetype:generate -DarchetypeGroupId=<custom-archetype group id e.g. zerocode.archetype>
-    -DarchetypeArtifactId=<custom-archetype artifactid e.g. zerocodeArchetype>
-    -DarchetypeVersion=<custom-archetype version e.g. 1.0-SNAPSHOT>
-    -DgroupId=<new project Group Id>
-    -DartifactId=<new project artifact Id>"
+    -DarchetypeArtifactId=<custom-archetype artifactid e.g. zerocode-maven-archetype>
+    -DarchetypeVersion=<custom-archetype version e.g. 1.3.20>
+    -DgroupId=<new project Group Id e.g. com.mycompany>
+    -DartifactId=<new project artifact Id e.g. my-api-e2e-testing>"
 ```
 
 The final command should look like below:
-> $ mvn archetype:generate -DarchetypeGroupId=zerocode.archetype -DarchetypeArtifactId=zerocodeArchetype -DarchetypeVersion=1.0-SNAPSHOT -DgroupId=com.xbox -DartifactId=game-app
+> $ mvn archetype:generate -DarchetypeGroupId=org.jsmart -DarchetypeArtifactId=zerocode-maven-archetype -DarchetypeVersion=1.3.20 -DgroupId=com.mycompany -DartifactId=my-api-e2e-testing
 
 
 Optional step
