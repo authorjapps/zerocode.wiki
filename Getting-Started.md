@@ -37,24 +37,33 @@ Where, the `hello_world_scenario_happy_path.json` looks like below.
                           hello_world_scenario_happy_path.json
                           ------------------------------------
 {
-    "scenarioName": "Validate the GET api @@Richard",
+    "scenarioName": "Validate the GET api @@Richard",     // <--- Free text with author meta data
     "steps": [
         {
-            "name": "get_user_details",
-            "url": "/users/octocat",
-            "method": "GET",
+            "name": "get_user_details",                   // <--- Hook for next step
+            "url": "/users/octocat",                      // <--- Http URL relative to the host
+            "method": "GET",                              // <--- Http method GET, PUT, POST or DELETE etc
+            "retry": { 
+                "max": 5, 
+                "delay": 500                              // <--- configurable retry options
+            },
             "request": {
-                "headers" : { 
-                   "Content-Type" : "application/json"
+                "headers": {
+                    "Content-Type": "application/json"    // <--- Http request headers
+                },
+                "queryParams":{
+                    "type": "user"                        // <--- Http query params
                 }
             },
             "verify": {
-                "status": 200,
-                "headers" : { 
-                   "Content-Type" : [ "application/json; charset=utf-8" ]
+                "status": 200,                            // <--- Http status code
+                "headers": {
+                    "Content-Type": [
+                        "application/json; charset=utf-8" // <--- Http response headers
+                    ]
                 },
                 "body": {
-                    "login" : "octocat"
+                    "login": "octocat"                    // <--- Http response payload
                 }
             }
         }
@@ -78,22 +87,27 @@ Or using YAML:
                        hello_world_scenario_happy_path.yaml
                        ------------------------------------
 
----
-scenarioName: Validate the GET api @@Richard
+scenarioName: Validate the GET api @@Richard              
 steps:
-- name: get_user_details
-  url: "/users/octocat"
-  method: GET
+ -
+  name: get_user_details                                  // <--- Hook for next step
+  url: /users/octocat                                     // <--- Http URL relative to the host
+  method: GET                                             // <--- Http method GET, PUT, POST or DELETE etc
+  retry:
+   max: 3                                                 // <--- configurable retry options
+   delay: 1000
   request:
-    headers:
-      Content-Type: application/json
+   headers:
+    Content-Type: application/json                        // <--- Http request headers
+   queryParams:
+    type: user                                            // <--- Http query params
   verify:
-    status: 200
-    headers:
-      Content-Type:
-      - application/json; charset=utf-8
-    body:
-      login: octocat
+   status: 200                                            // <--- Http status code
+   headers:
+    Content-Type:
+     - application/json; charset=utf-8                    // <--- Http response headers
+   body:                                                  // <--- Http response payload
+    login: octocat
 ```
 
 Runner:
