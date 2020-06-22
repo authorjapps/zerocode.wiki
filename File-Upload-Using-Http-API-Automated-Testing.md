@@ -99,5 +99,6 @@ Upload one or more files along with form key-value pairs
 ```
 Conclusion
 ===
-[Issue link](https://github.com/authorjapps/zerocode/issues/107)
+- Related [Issue link](https://github.com/authorjapps/zerocode/issues/107)
+- Examples to clone and run locally using a spring-boot application is [here](https://github.com/authorjapps/spring-boot-integration-test)
 
