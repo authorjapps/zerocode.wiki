@@ -32,7 +32,7 @@ Upload one or more files using http post
         {
             "name": "upload_a_pdf_file",
             "url": "/api/abc-bank/upload",
-            "operation": "POST",
+            "method": "POST",
             "request": {
                 "headers": {
                     "content-type": "multipart/form-data"
@@ -70,7 +70,7 @@ Upload one or more files along with form key-value pairs
         {
             "name": "upload_a_pdf_file",
             "url": "/api/abc-bank/upload/filesAndRequestParams",
-            "operation": "POST",
+            "method": "POST",
             "request": {
                 "headers": {
                     "content-type": "multipart/form-data"
