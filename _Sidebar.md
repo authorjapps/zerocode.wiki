@@ -6,6 +6,7 @@
   + [JSON or YAML based test-scenarios](https://github.com/authorjapps/zerocode/wiki/User-journey:-Create,-Update-and-GET-Employee-Details#using-json)
   + [Dealing with YAML payload and arrays](https://github.com/authorjapps/zerocode/wiki/YAML-DSL-For-Test-Scenarios)
   + [Finished writing tests - Setting up CI Jenkins Build Pipe Line](https://github.com/authorjapps/zerocode/wiki/After-you-have-written-all-the-tests,-what's-next)
+  + [Gradle Switching Environment like Maven -D](https://github.com/authorjapps/zerocode/wiki/Gradle-Passing-System-Properties-Switching-Environments)
   
 
 + Matchers
