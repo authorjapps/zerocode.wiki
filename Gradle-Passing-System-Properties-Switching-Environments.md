@@ -8,8 +8,9 @@ test {
 
 Then run Gradle CLI command:
 ```bash
-mvn test -Denv=dev
-mvn test -Denv=sit
+gradle test -Denv=dev
+
+gradle test -Denv=sit
 ```
 
 or alternatively,
