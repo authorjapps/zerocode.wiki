@@ -1,7 +1,8 @@
 Introduction
 ===
-Retry mechanism is particularly useful when the step fails for the first time and there is a chance to get the API response as expected which could make the test pass.
-This happens mostly during a async call in the earlier steps or a CDC update which slightly delays in persisting the changes in the earlier step.
+Retry mechanism is particularly useful when the step fails for the first time and there is a chance to get the API response as expected in teh next invocation which could make the test pass.
+
+This happens mostly during a async call in the earlier steps or an CDC update which could slightly delay in persisting the changes into the server in the earlier step(s).
 > where,  
 > CDC = Change Data Capture
 
