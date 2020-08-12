@@ -1,8 +1,8 @@
 Introduction
 ===
-Retry mechanism is particularly useful when the step fails for the first time and there is a chance to get the API response as expected in teh next invocation which could make the test pass.
+Retry mechanism is particularly useful when the step fails for the first time and there is a chance to get the API response as expected in the subsequent invocations which could make the test pass.
 
-This happens mostly during a async call in the earlier steps or an CDC update which could slightly delay in persisting the changes into the server in the earlier step(s).
+This happens mostly during a async call or an CDC update in the earlier steps which could slightly delay the persistence of the state changes into the server/DB.
 > where,  
 > CDC = Change Data Capture
 
@@ -48,7 +48,7 @@ When the server responds with status 200, there will be no more retries/invocati
 
 Reports
 ===
-CSV or HTML report will have only one entry ie the final outcome of the step after all retries exhausted
+CSV or HTML report will have only one entry of this retry step i.e. the final outcome of the step after all retries exhausted
 
 Logs
 ===
