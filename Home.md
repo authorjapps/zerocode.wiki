@@ -785,6 +785,7 @@ Handy JSON and YAML slice/dice, format conversion, JSON Path evaluations tools c
   + Remove a node -> Click on left arrow
 + [Beautify, Minify, Copy Jayway JSON Path](http://jsonpathfinder.com/)
 + [JSON Path Evaluator](http://jsonpath.herokuapp.com/?path=$.store.book[*].author)
++ [XML escape double quotes for SOAP](https://www.freeformatter.com/java-dotnet-escape.html#ad-output)
 
 Inspired By
 ===
