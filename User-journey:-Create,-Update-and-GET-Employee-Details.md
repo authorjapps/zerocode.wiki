@@ -20,15 +20,16 @@ In _Declarative Testing_, the framework here does the job for us behind the scen
 + Doing the result comparison of the **actual** vs **expected** response for our "_assertions_". 
   + Here we can choose to skip the fields we do not need to assert
   + Or keep some fields as `not null` if server response is in-deterministic
-  + We keep the payload as JSON with its structure intact
+  + We keep the payload as JSON structure as it is or we have the option to use the flat key-value assertions using the JSON Path
+  + We have the option of comparing the results in [LINIENT or STRICT mode](https://github.com/authorjapps/zerocode/wiki/Strict-Mode-Payload-Comparison)
 
 _It saves us from the major hassles of writing any code to do the above repetitive tasks._
 
 
-Let's see how it is applied in a user journey.
+Let's see how it is applied to a user journey.
 
 
-USER JOURNEY - Acceptance Criterias(ACs)
+USER JOURNEY - Acceptance Criteria(ACs)
 ===
 
 + AC1
