@@ -30,7 +30,7 @@ Developer Guide
 * [Parameterized Scenario](#parameterized-scenario)
 * [Using Custom HttpClient](#using-custom-httpclient)
 * [Sending query params to HTTP methods](#sending-query-params-to-http-methods)
-* [File upload using HTTP API](#TODO)
+* [File upload using HTTP API](https://github.com/authorjapps/zerocode/wiki/File-Upload-Using-Http-API-Automated-Testing)
 * [Http Basic-Auth security validation](#http-basic-auth-security-validation)
 * [Boundary End Point Mocking](#boundary-end-point-mocking)
 * [Externalizing RESTful host and port](#externalizing-restful-host-and-port)
