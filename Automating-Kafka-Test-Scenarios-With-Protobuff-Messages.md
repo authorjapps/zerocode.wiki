@@ -2,33 +2,79 @@
 
 Description
 ===
-@respondsidd TODO
+Google Protobuf is an excellent candidate for serializing messages to send over network due to it provides a very fast serialization algorithm, allows disk space optimization etc. It is also very efficient to serialize the Kafka value to send to a kafka topic.
 
+Protobuf can be used for serializing, deserializing and validating data structures/schemas. `proto-c` is used as Protobuf compiler which compiles the “.proto” files into Java code(also supports for native code generation for most of the mainstream programming languages)
 
 Creating Proto Messages
 ===
-@respondsidd TODO
-
+The compiled java class for the proto messages are generated at the `target` folder.
+e.g.
+![image](https://user-images.githubusercontent.com/12598420/92155197-e4023180-ee1e-11ea-93e1-1597ba17d89c.png)
 
 Compiling Proto Messages
 ===
-Using maven plugin  TODO
-@respondsidd TODO
+See `zerocode/kafka-testing/pom.xml`.
+
+Using maven plugin,
+```XML
+<plugin>
+	<groupId>com.github.os72</groupId>
+	<artifactId>protoc-jar-maven-plugin</artifactId>
+	<version>3.11.4</version>
+	<executions>
+		<execution>
+			<phase>generate-sources</phase>
+			<goals>
+				<goal>run</goal>
+			</goals>
+			<configuration>
+				<protocVersion>3.11.4</protocVersion> <!-- Pick your project compatible version -->
+				<includeDirectories>
+					<include>src/main/proto</include>
+				</includeDirectories>
+				<inputDirectories>
+					<include>src/main/proto</include>
+				</inputDirectories>
+			</configuration>
+		</execution>
+	</executions>
+</plugin>
+```
 
 
 Producing Proto Messages
 ===
-@respondsidd TODO
+See the section "Working Example"
 
 
 Consuming Proto Messages
 ===
-@respondsidd TODO
+See the section "Working Example"
 
 
 SerDe Properties
 ===
-@respondsidd TODO
+Producer:
+```properties
+# =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+#          kafka producer properties
+# =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+client.id=zerocode-producer
+key.serializer=org.apache.kafka.common.serialization.IntegerSerializer
+value.serializer=org.apache.kafka.common.serialization.ByteArraySerializer
+
+```
+
+Consumer:
+```properties
+# =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+#          kafka consumer properties
+# =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+group.id=consumerGroup14
+key.deserializer=org.apache.kafka.common.serialization.IntegerDeserializer
+value.deserializer=org.apache.kafka.common.serialization.ByteArrayDeserializer
+```
 
 
 Working Example
@@ -45,7 +91,6 @@ zerocode/kafka-testing/src/test/resources/kafka/produce-consume/test_kafka_proto
 
 Sample Test Result and Logs
 ===
-
 
 <details>
 <summary>Result and Logs(click to expand)</summary>
