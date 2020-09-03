@@ -1,5 +1,3 @@
-@respondsidd TODO
-
 Description
 ===
 Google Protobuf is an excellent candidate for serializing messages to send over network due to it provides a very fast serialization algorithm, allows disk space optimization etc. It is also very efficient to serialize the Kafka value to send to a kafka topic.
