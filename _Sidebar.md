@@ -39,7 +39,7 @@
 
 + Kafka Testing
   + [Introduction](https://github.com/authorjapps/zerocode/wiki/Kafka-Testing-Introduction)
-  + [Produce proto message](https://github.com/authorjapps/zerocode/wiki/Automating-Kafka-Test-Scenarios-With-Protobuff-Messages) 
+  + [Produce, consume proto message](https://github.com/authorjapps/zerocode/wiki/Automating-Kafka-Test-Scenarios-With-Protobuff-Messages) 
   + [Produce raw message](https://github.com/authorjapps/zerocode/wiki/Produce-raw-message)
   + [Consume raw message](https://github.com/authorjapps/zerocode/wiki/Consume-RAW-message)
   + [Produce JSON message](https://github.com/authorjapps/zerocode/wiki/Produce-JSON-message)
