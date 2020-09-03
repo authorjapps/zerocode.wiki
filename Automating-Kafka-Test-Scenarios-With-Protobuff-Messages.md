@@ -33,7 +33,15 @@ SerDe Properties
 
 Working Example
 ===
-@respondsidd TODO
+
+JUnit class:
+```
+zerocode/kafka-testing/src/test/java/org/jsmart/zerocode/integration/tests/kafka/protobuf/KafkaProtobufTest.java
+```
+Scenario:
+```
+zerocode/kafka-testing/src/test/resources/kafka/produce-consume/test_kafka_protobuf.json
+```
 
 Sample Test Result and Logs
 ===
@@ -256,7 +264,7 @@ kafka.bootstrap.servers - localhost:9092
 step:consume_protobuf_person
 id:null
 url:kafka-topic:demo-protobuf-topic
-method:UNLOAD
+method:CONSUME
 request:
 {
   "consumerLocalConfigs" : {
@@ -310,14 +318,6 @@ Steps were:[produce_protobuf_person, consume_protobuf_person]
 Results :
 
 Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
-
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time: 24.579 s
-[INFO] Finished at: 2020-09-03T19:01:14+01:00
-[INFO] Final Memory: 28M/343M
-[INFO] ------------------------------------------------------------------------
 $ 
 
 ```
