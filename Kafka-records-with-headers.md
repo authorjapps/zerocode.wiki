@@ -97,6 +97,46 @@ A sample PRODUCE and CONSUME scenario would look like below:
 
 ```
 
+or if you are using YAML, you can do it following way:
+```YAML
+---
+scenarioName: Produce a message with headers to a Kafka topic
+steps:
+- name: produce_to_kafka
+  url: kafka-topic:demo-json-headers-topic
+  operation: PRODUCE
+  request:
+    recordType: JSON
+    records:
+    - key: 101
+      value:
+        name: Jey
+      headers:
+        myKey: something
+        correlationId: e.g.d85e88d2-3247-40a8-9c56-ec29004c45c9
+  assertions:
+    status: Ok
+    recordMetadata: "$NOT.NULL"
+- name: consume_from_kafka
+  url: kafka-topic:demo-json-headers-topic
+  operation: unload
+  request:
+    consumerLocalConfigs:
+      recordType: JSON
+      commitSync: true
+      maxNoOfRetryPollsOrTimeouts: 3
+  assertions:
+    size: 1
+    records:
+    - key: 101
+      value:
+        name: Jey
+      headers:
+        myKey: something
+        correlationId: e.g.d85e88d2-3247-40a8-9c56-ec29004c45c9
+
+```
+
 Conclusion
 ===
 Please visit the example module repo for working examples to clone and try at home.
