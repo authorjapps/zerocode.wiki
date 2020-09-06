@@ -1,6 +1,6 @@
 Introduction
 ===
-todo - write a business usecase of sending a records with headers(one or two precise lines only)
+This page explains how to send Kafka headers through PRODUCE operation for automated Kafka testing
 
 Records With Headers (Produce)
 ===
@@ -36,21 +36,70 @@ Below are the examples of sample records with headers:
 
 Test Scenario
 ===
-Provide sample test scenarios for 
+A sample PRODUCE and CONSUME scenario would look like below:
+```JSON
+{
+    "scenarioName": "Produce a message with headers to a Kafka topic",
+    "steps": [
+        {
+            "name": "produce_to_kafka",
+            "url": "kafka-topic:demo-json-headers-topic",
+            "operation": "PRODUCE",
+            "request": {
+                "recordType": "JSON",
+                "records": [
+                    {
+                        "key": 101,
+                        "value": {
+                            "name": "Jey"
+                        },
+                        "headers": {
+                            "myKey": "something",
+                            "correlationId": "e.g.d85e88d2-3247-40a8-9c56-ec29004c45c9"
+                        }
+                    }
+                ]
+            },
+            "assertions": {
+                "status": "Ok",
+                "recordMetadata": "$NOT.NULL"
+            }
+        },
+        {
+            "name": "consume_from_kafka",
+            "url": "kafka-topic:demo-json-headers-topic",
+            "operation": "unload",
+            "request": {
+                "consumerLocalConfigs": {
+                    "recordType": "JSON",
+                    "commitSync": true,
+                    "maxNoOfRetryPollsOrTimeouts": 3
+                }
+            },
+            "assertions": {
+                "size": 1,
+                "records": [
+                    {
+                        "key": 101,
+                        "value": {
+                            "name": "Jey"
+                        },
+                        "headers": {
+                            "myKey": "something",
+                            "correlationId": "e.g.d85e88d2-3247-40a8-9c56-ec29004c45c9"
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}
 
-## JSON
-todo
-
-## RAW
-todo
-
-
-Records With Headers (Consume)
-===
-to do - mimic the above `produce` pattern for this section. Add sub sections etc
-
+```
 
 Conclusion
 ===
-Please visit [HelloWorld Kafka Streaming]() repo for working examples to clone and try at home
+Please visit the example module repo for working examples to clone and try at home.
++ [Produce, Consume JSON with headers](https://github.com/authorjapps/zerocode/blob/master/kafka-testing/src/test/java/org/jsmart/zerocode/integration/tests/kafka/produce/KafkaProduceWithHeadersTest.java)
++ [Produce, Consume RAW with headers](https://github.com/authorjapps/zerocode/blob/master/kafka-testing/src/test/java/org/jsmart/zerocode/integration/tests/kafka/produce/KafkaProduceRawWithHeadersTest.java)
 
