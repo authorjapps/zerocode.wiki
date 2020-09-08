@@ -5,11 +5,11 @@
 ## Table Of Content
 
 + [Quick Overview](#quick-overview)
-+ [User Journey To Test Case(example)](#user-journey---acceptance-criteriasacs)
++ [Convert User Journey To Test Case (an example)](#user-journey---acceptance-criteriasacs)
   + [Using JSON](#using-json)
   + [Using YAML](#using-yaml)
 + [If You Have Time to Read](#if-you-have-time-to-read)
-+ [What We Did Not Have to Do(luckily)](#what-we-did-not-have-to-doluckily)
++ [The Hassles We escaped(luckily) During BDD](#what-we-did-not-have-to-doluckily)
 + [See Things In Action](#see-this-in-actionhelloworld)
 
 Quick Overview
