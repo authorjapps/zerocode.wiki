@@ -1,8 +1,14 @@
 Table of contents
 ===
+   * [Minimum System Requirements](#minimum-system-requirements)
    * [Steps](#steps)
    * [An user-journey test scenario - example](#an-user-journey-test-scenario-example)
    * [Try-at-home examples](#try-at-home-examples)
+
+Minimum System Requirements
+===
++ JDK 8 
++ JUnit 4.12
 
 Steps
 ===
