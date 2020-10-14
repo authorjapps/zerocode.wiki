@@ -7,6 +7,6 @@ In this Wiki page, first we will discuss various concepts of Kafka distributed s
 
 Also, we will learn about the advantages of the declarative way of testing Kafka applications over the traditional/existing forms of testing.
 
-We will learn how it enables us to keep the test-cases clean, readable and simple. Please visit our Zerocode knowledge hub to view the full article.
+We will learn how it enables us to keep the test-cases clean, readable and simple. 
 
 Please visit our [Zerocode knowledge hub](https://knowledge.zerocode.io/knowledge/kafka-testing-introduction) to view the full [article](https://knowledge.zerocode.io/knowledge/kafka-testing-introduction).
