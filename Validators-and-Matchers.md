@@ -12,7 +12,7 @@ Validators
 ===
 Validators are used to validate a field and its value in an API response by directly pointing to the position of the field using JSON Path. This way we can entirely skip the arranging of the fields in the object hierarchy for the purpose of validations.
 
-This is particularly useful for service `health-checks` or when we have only a couple of fields or fewer fields to validate in a complex object(`JSON`) structure.
+This is particularly useful for service `health-checks` or when we have only a couple of fields or fewer fields to validate in a complex object(`JSON`) structure. Also, it is useful when validating a specific element in the array. 
 
 ## Field validator
 ```yaml
