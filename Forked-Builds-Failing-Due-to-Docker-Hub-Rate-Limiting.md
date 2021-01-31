@@ -1,4 +1,4 @@
-_Apologies for this temporary inconvenience due to branch job failures, we are trying to resolve this soon._
+_Apologies for this temporary inconvenience due to branch job failures, but you can directly raise PR by branching out master branch._
 
 Please note:
 ===
@@ -8,7 +8,7 @@ Due to the Docker Hub Rate Limiting on the image pulls, you need to branch out f
 
 Solution
 ===
-Please request collaborator access when you need to raise a PR. This will enable you to branch out from the original repo and raise a PR.
+Please request collaborator access when you need to raise a PR. This will enable you to branch out from the original repo and raise a PR. This way branch jobs build fine.
 
 Learn More>>
 ===
