@@ -155,7 +155,7 @@ To bring the containers up,
 >   docker-compose -f kafka-single-node.yml up -d
 
 To bring the containers down,
-> docker-compose -f kafka-single-node.yml up -d
+> docker-compose -f kafka-single-node.yml down
 
 To view the kafka server logs
 >  To bring the containers down,
