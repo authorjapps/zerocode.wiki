@@ -45,6 +45,7 @@
   + [Produce JSON message](https://github.com/authorjapps/zerocode/wiki/Produce-JSON-message)
   + [Consume JSON message](https://github.com/authorjapps/zerocode/wiki/Consume-JSON-message)
   + [Produce and consume XML message](https://github.com/authorjapps/zerocode/wiki/Producing-and-consuming-XML-message-to-and-from-a-Kafka-topic)
+  + [Kafka - consume the latest message or n latest messages](https://github.com/authorjapps/zerocode/wiki/Kafka-consume-the-latest-message-or-n-latest-messages)
   + [Produce avro message]()
   + [Consume avro message]()
   + [KSQL in action]()
