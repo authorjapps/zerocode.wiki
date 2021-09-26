@@ -16,6 +16,7 @@
   + [Validators vs Matchers](https://github.com/authorjapps/zerocode/wiki/Validators-and-Matchers)
 
 + Zerocode Value Tokens
+  + [DATE, DATETIME and More>>](https://github.com/authorjapps/zerocode/wiki/Zerocode-DATE-and-DATETIME)
   + [LOCALDATE.TODAY](https://github.com/authorjapps/zerocode/wiki/Token:-LocalDate-Today)
   + [LOCALDATETIME.NOW](https://github.com/authorjapps/zerocode/wiki/Token:-LocalDateTime-Now)
   + [RANDOM.NUMBER](https://github.com/authorjapps/zerocode/wiki/Token:-Random-Number)
