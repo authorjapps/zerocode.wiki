@@ -1,3 +1,6 @@
+# BASIC GUIDELINES
+This repo is maintained with contributions from various collaborators across the world. On the personal front, recently I as well as other contributors have been slightly busy with their respective day jobs, family and other side projects. Hence to resolve the issues quickly and efficiently, please follow the simple guidelines below. Please keep the problem description as straightforward as it can be so that it can be understood at the 1st read.
+
 1. Basic guidelines are laid down in [CONTRIBUTING](https://github.com/authorjapps/zerocode/blob/master/CONTRIBUTING.md) for raising an issue or a feature request
 Clearly capture in term of the following:
 - Is it an issue ?
@@ -20,8 +23,9 @@ Clearly capture in term of the following:
 7. If you are simply asking a question or want to clarify something, please explain the issue in terms of what you want to achieve or which business use-case you want to solve. Please explain this with clarity.
 
 Example
-===
-### Wrong way:
+--------
+
+# Wrong way:
 _Note here: There is no business scenario or usecase provided. This makes difficult for our collaborators to understand the scenario you are trying to automate._
 
 As an automation tester
@@ -32,7 +36,7 @@ I want `$EQ/$NOT.EQ for non-numerics` to be supported by the framework
 
 So that I can compare strings using `$NOT.EQ` and continue to do my automation work.
 
-### Right way:
+# Right way:
 _Note here: There is a business scenario or usecase provided next to the issue description_ 👍 
 
 AC:
