@@ -4,6 +4,7 @@
    * [Using ${RANDOM.NUMBER}](#using-randomnumber)
    * [Using ${RANDOM.NUMBER.FIXED}](#using-randomnumberfixed)
    * [Using ${RANDOM.NUMBER:10}](#using-randomnumber10)
+   * [Using ${GLOBAL.RANDOM.NUMBER}](#using-randomnumber10)
    * [Conclusion](#conclusion)
    * [Available since](#available-since)
 
@@ -148,6 +149,12 @@ request:
 Using `${RANDOM.NUMBER:10}`
 ===
 We can limit random numbers' length. In this case random numbers length(digit count) would be 10. 
+
+Using `${GLOBAL.RANDOM.NUMBER}`
+===
+In this case all the `${GLOBAL.RANDOM.NUMBER}` random numbers are replaced with a unique number for the entire test session until JVM exits.
+This can be used in the scenarios or steps or the properties files where you need the randomness of the ID for the entire test suite run  
+e.g. for an entire CI build job run.
 
 Conclusion
 ===
