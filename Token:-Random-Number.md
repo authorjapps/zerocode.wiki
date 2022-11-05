@@ -156,6 +156,8 @@ In this case all the `${GLOBAL.RANDOM.NUMBER}` random numbers are replaced with 
 This can be used in the scenarios or steps or the properties files where you need the randomness of the ID for the entire test suite run  
 e.g. for an entire CI build job run.
 
+Available since `V 1.3.31`
+
 Conclusion
 ===
 Please visit the [Hello World Example(Click this)](https://github.com/sparrowV/zerocode-hello-world/blob/master/src/test/resources/helloworld_random_number/hello_world_random_numbers.json) to see the usages.
