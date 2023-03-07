@@ -64,6 +64,8 @@
   + [Default timestamp provided by Kafka]()
   + [Consume and assert avro schema metadata]()
   + [Error handling - produce via avro schema ]()
+  + [Sorting Kafka records consumed](https://github.com/authorjapps/zerocode/wiki/Sort-records-consumed-from-Kafka-Topic-and-assert(also-sort-API-response))
+
 
 + DB Testing
   + [Postgres db data validation](https://github.com/authorjapps/zerocode/wiki/Sample-DB-SQL-Executor)
