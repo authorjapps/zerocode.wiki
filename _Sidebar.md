@@ -37,6 +37,7 @@
   + [Sending "Content-Type": "application/x-www-form-urlencoded"](https://github.com/authorjapps/zerocode/wiki/application-x-www-form-urlencoded-urlencoded-with-KeyValue-params)
   + [Http max implicit delay and connection timeout](https://github.com/authorjapps/zerocode/wiki/HTTP-max-timeout-or-implicit-wait)
   + [Retry mechanism](https://github.com/authorjapps/zerocode/wiki/Zerocode-retry-step-during-API-test-automation)
+  + [File Upload Testing - Send POST request via form-data](https://github.com/authorjapps/zerocode/wiki/File-upload-test-automation---Send-a-POST-request-using-form-data)
 
 + Kafka Testing
   + [Introduction](https://github.com/authorjapps/zerocode/wiki/Kafka-Testing-Introduction)
