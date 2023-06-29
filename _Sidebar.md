@@ -38,6 +38,7 @@
   + [Http max implicit delay and connection timeout](https://github.com/authorjapps/zerocode/wiki/HTTP-max-timeout-or-implicit-wait)
   + [Retry mechanism](https://github.com/authorjapps/zerocode/wiki/Zerocode-retry-step-during-API-test-automation)
   + [File Upload Testing - Send POST request via form-data](https://github.com/authorjapps/zerocode/wiki/File-upload-test-automation---Send-a-POST-request-using-form-data)
+  + [Sending bare JSON String in the body](https://github.com/authorjapps/zerocode/wiki/Passing-bare-String-JSON-as-body-or-payload-to-the-target-API)
 
 + Kafka Testing
   + [Introduction](https://github.com/authorjapps/zerocode/wiki/Kafka-Testing-Introduction)
