@@ -4,6 +4,7 @@ If you are not sure where to start, why not take a look at the [What is Zerocode
 
 Features
 ===
+   * [Pre-requisites and System Requirements](https://github.com/authorjapps/zerocode/wiki/Pre%E2%80%90requisites-and-System-Requirements)
    * [Introduction](#introduction)
    * [Super Easy and Zero Complexity](#super-easy-and-reduced-complexity)
    * [Validators Vs Matchers](https://github.com/authorjapps/zerocode/wiki/Validators-and-Matchers)
