@@ -1,7 +1,7 @@
 # Documentation - How to fix or add content?
 
 ## Steps Below
-Take a new branch out from the "main".
+Take a new branch out from the "main" from the below repo.
 
 - --> Then navigate to "pages" folder here https://github.com/authorjapps/zerocode-tdd-docs/tree/next/pages 
 - --> Then visit/check each folder and apply the ACs:
