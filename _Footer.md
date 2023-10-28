@@ -1,1 +1,1 @@
-Visit the [Zerocode README Page](https://github.com/authorjapps/zerocode) for all things.
+Visit the [Zerocode Documentation Site](https://github.com/authorjapps/zerocode#documentation) for all things.
