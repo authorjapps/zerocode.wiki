@@ -1,11 +1,14 @@
-# Documentation - How to fix or add content?
+# Documentation - How to fix or add new content to the Documentation?
 
 ## Steps Below
 Take a new branch out from the "main" from the below repo.
 
-- --> Then navigate to "pages" folder here https://github.com/authorjapps/zerocode-tdd-docs/tree/next/pages 
-- --> Then visit/check each folder and apply the ACs:
-- --> If new pages are needed, add a MDX file under the relevant/obvious folder(please ask when in doubt)
+- --> Then navigate to respective folder unser "pages" e.g.
+  - "microservices" : https://github.com/authorjapps/zerocode-tdd-docs/tree/main/pages/microservices
+  - "kafka" : https://github.com/authorjapps/zerocode-tdd-docs/tree/main/pages/kafka
+  - so on...
+- Add a new Page or modify the content as required by the story/issues or you want to amend anything in general
+- --> If you are adding new pages, add a MDX file under the relevant folder(please ask when in doubt)
 
 ```
 
