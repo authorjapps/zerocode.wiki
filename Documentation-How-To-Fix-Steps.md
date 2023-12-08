@@ -5,12 +5,13 @@
 Create a new branch(or fork)from the "main" from the below repo:
 > Repo: https://github.com/authorjapps/zerocode-tdd-docs
 
-- --> Then navigate to respective folder unser "pages" e.g.
-  - "microservices" folder: https://github.com/authorjapps/zerocode-tdd-docs/tree/main/pages/microservices
-  - "kafka" folder: https://github.com/authorjapps/zerocode-tdd-docs/tree/main/pages/kafka
+- --> Then navigate to respective folder under "pages" folder e.g.
+  - For "microservices" related content: https://github.com/authorjapps/zerocode-tdd-docs/tree/main/pages/microservices
+  - For "kafka" related content: https://github.com/authorjapps/zerocode-tdd-docs/tree/main/pages/kafka
   - so on... depending on the content you are trying to add/modify
 - --> Add a new Page or modify the existing content as required
-- --> If you are adding new pages, add a ".MDX" file under the relevant folder(or ask if in doubt)
+- --> If you are adding any new page(s), then add a ".MDX" file under the relevant folder(or ask if in doubt)
+  - _Note ".MD" file also works_
 
 ```
 
