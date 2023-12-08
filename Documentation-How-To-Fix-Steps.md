@@ -30,10 +30,10 @@ security
 ```
 
 Step 1:
-- First, add/amend soem content and then raise a PR and get it approved
+- First, add/amend the required content and then raise a PR and get it approved
 
 Step 2:
-- Do the similar changes to few more folders/pages and raise another PR
+- If needed, Do the changes to more pages/contents and raise another PR
 
 Step 3:
-- If more content is to be fixed, then raise more smaller PRs instead of a large PR, which will be easy to review and merge
+- If more content is to be added/fixed, then raise more smaller PRs(instead of a large PR), which  makes it easy to review and merge
