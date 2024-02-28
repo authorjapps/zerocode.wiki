@@ -1,7 +1,10 @@
 # Documentation - How to fix or add new content to the Documentation?
 
-## Steps Below
+## Template To Use
+Use this template when you are adding a new documentation page or amending an existing page.
+Visit: [here](https://github.com/authorjapps/zerocode/wiki/Documentation-%E2%80%90-Template-Page)
 
+## Steps Below
 Create a new branch(or fork)from the "main" from the below repo:
 > Repo: https://github.com/authorjapps/zerocode-tdd-docs
 
@@ -39,6 +42,3 @@ Step 2:
 Step 3:
 - If more content is to be added/fixed, then raise more smaller PRs(instead of a large PR), which  makes it easy to review and merge
 
-## Template To Use
-Use this template when you are adding a new documentation page.
-Visit: [here](https://github.com/authorjapps/zerocode/wiki/Documentation-%E2%80%90-Template-Page)
