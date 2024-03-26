@@ -2,7 +2,8 @@
 
 ## Template To Use
 Use this template when you are adding a new documentation page or amending an existing page.
-Visit: [here](https://github.com/authorjapps/zerocode/wiki/Documentation-%E2%80%90-Template-Page)
+
+Template link: [here](https://github.com/authorjapps/zerocode/wiki/Documentation-%E2%80%90-Template-Page)
 
 ## Steps Below
 Create a new branch(or fork)from the "main" from the below repo:
