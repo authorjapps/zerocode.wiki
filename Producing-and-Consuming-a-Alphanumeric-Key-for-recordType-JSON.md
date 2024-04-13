@@ -41,7 +41,7 @@ See below :
                 "size": 1,
                 "records": [
                     {
-//                        "key": "${$.do_produce.request.records[0].key}", //<----- DO NOT ASSERT THE KEY
+//                        "key": "${$.do_produce.request.records[0].key}", //<----- DO NOT ASSERT THE KEY(See below on how to assert the key.)
                         "value": {
                             "appName": "App X"
                         }
