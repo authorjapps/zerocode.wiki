@@ -1,4 +1,152 @@
 # EXAMPLE OF TEST SCENARIO
+> Release version > 1.3.42
+
+See below : 
+`"key": "EMP-123",`
+
+```JSON
+{
+    "scenarioName": "DEMO SCENARIO - JSON String alphanumeric string key",
+    "steps": [
+        {
+            "name": "do_produce",
+            "url": "kafka-topic:THE_TEST_TOPIC",
+            "operation": "produce",
+            "request": {
+                "recordType": "JSON",
+                "records": [
+                    {
+                        "key": "EMP-123",
+                        "value": {
+                            "appName": "App X"
+                        }
+                    }
+                ]
+            },
+            "verify": {
+                "status": "Ok"
+            }
+        },
+        {
+            "name": "do_consume",
+            "url": "kafka-topic:THE_TEST_TOPIC",
+            "operation": "consume",
+            "request": {
+                "consumerLocalConfigs": {
+                    "recordType": "JSON",
+                    "commitSync": true,
+                    "showRecordsConsumed": true,
+                    "maxNoOfRetryPollsOrTimeouts": 3
+                }
+            },
+            "verify": {
+                "records": [
+                    {
+                        "key": "${$.do_produce.request.records[0].key}",
+                        "value": {
+                            "appName": "App X"
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}
+```
+
+# OUTPUT
+```JAVA
+2024-04-21 15:19:33,235 [main] WARN  o.j.z.c.r.StepNotificationHandler - 
+***Step PASSED - Scenario:DEMO SCENARIO - JSON String alphanumeric string key -> do_produce
+--------- TEST-STEP-CORRELATION-ID: 60089fbe-c392-40b2-9f0d-03b67fb52de9 ---------
+*requestTimeStamp:2024-04-21T15:19:33.105
+step:do_produce
+id:None
+url:kafka-topic:THE_TEST_TOPIC
+method:PRODUCE
+request:
+{
+  "recordType" : "JSON",
+  "records" : [ {
+    "key" : "EMP-123",
+    "value" : {
+      "appName" : "App X"
+    }
+  } ]
+} 
+--------- TEST-STEP-CORRELATION-ID: 60089fbe-c392-40b2-9f0d-03b67fb52de9 ---------
+Response:
+{
+  "status" : "Ok",
+  "recordMetadata" : {
+    "offset" : 0,
+    "timestamp" : 1713712773230,
+    "serializedKeySize" : 7,
+    "serializedValueSize" : 19,
+    "topicPartition" : {
+      "hash" : 1415128977,
+      "partition" : 0,
+      "topic" : "THE_TEST_TOPIC"
+    }
+  }
+}
+*responseTimeStamp:2024-04-21T15:19:33.234 
+*Response delay:129.0 milli-secs 
+---------> Expected Response: <----------
+{
+  "status" : "Ok"
+} 
+ 
+-done-
+
+2024-04-21 15:19:45,271 [main] WARN  o.j.z.c.r.StepNotificationHandler - 
+***Step PASSED - Scenario:DEMO SCENARIO - JSON String alphanumeric string key -> do_consume
+--------- TEST-STEP-CORRELATION-ID: 7aadad7e-25a1-4eac-8127-6abf87c1b132 ---------
+*requestTimeStamp:2024-04-21T15:19:33.235
+step:do_consume
+id:None
+url:kafka-topic:THE_TEST_TOPIC
+method:CONSUME
+request:
+{
+  "consumerLocalConfigs" : {
+    "recordType" : "JSON",
+    "commitSync" : true,
+    "showRecordsConsumed" : true,
+    "maxNoOfRetryPollsOrTimeouts" : 3
+  }
+} 
+--------- TEST-STEP-CORRELATION-ID: 7aadad7e-25a1-4eac-8127-6abf87c1b132 ---------
+Response:
+{
+  "records" : [ {
+    "key" : "EMP-123",
+    "value" : {
+      "appName" : "App X"
+    },
+    "headers" : { }
+  } ],
+  "size" : 1
+}
+*responseTimeStamp:2024-04-21T15:19:45.270 
+*Response delay:12035.0 milli-secs 
+---------> Expected Response: <----------
+{
+  "records" : [ {
+    "key" : "EMP-123",
+    "value" : {
+      "appName" : "App X"
+    }
+  } ]
+} 
+ 
+-done-
+
+```
+
+--------
+
+# EXAMPLE OF TEST SCENARIO(OLD) - Earlier Release Version <= 1.3.42
 See below : 
 `"key": "\"EMP-123\"",`
 
