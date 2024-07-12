@@ -1,26 +1,26 @@
 # Documentation - How to fix or add new content to the Documentation?
 
-## Template To Use
+## Documentation Template To Use
 Use this template when you are adding a new documentation page or amending an existing page.
 
-Template link: [here](https://github.com/authorjapps/zerocode/wiki/Documentation-%E2%80%90-Template-Page)
+Use this Documentation Template: [here](https://github.com/authorjapps/zerocode/wiki/Documentation-%E2%80%90-Template-Page)
 
 ## Steps Below
 Create a new branch(or fork)from the "main" from the below repo:
 > Repo: https://github.com/authorjapps/zerocode-tdd-docs
 
-- --> Then navigate to respective folder under "pages" folder e.g.
+- Then navigate to respective folder under "pages" folder e.g.
   - For "microservices" related content: https://github.com/authorjapps/zerocode-tdd-docs/tree/main/pages/microservices
   - For "kafka" related content: https://github.com/authorjapps/zerocode-tdd-docs/tree/main/pages/kafka
   - so on... depending on the content you are trying to add/modify
-- --> Add a new Page or modify the existing content as required
-- --> If you are adding any new page(s), then add a ".MDX" file under the relevant folder(or ask if in doubt)
+- Add a new Page or modify the existing content as required
+- If you are adding any new page(s), then add a ".MDX" file under the relevant folder(or ask if in doubt)
   - _Note ".MD" file also works_
 
+## Folders 
 ```
-
-Folders List:
-==============
+List:
+======
 assertions
 blogs
 cicd
