@@ -10,6 +10,8 @@ Minimum System Requirements
 + JDK 8 
 + JUnit 4.12
 
+If you get error running on higher versions of Java/JDK, please raise an issue [here](https://github.com/authorjapps/zerocode/issues/new/choose)
+
 Steps
 ===
 Add this maven dependencies in `test` scope which transitively brings in `JUnit` lib.
