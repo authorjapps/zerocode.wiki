@@ -1,5 +1,5 @@
 + Read Our Blogs
-  + [Top 16 Open Source API Testing Tools For REST & SOAP Services](https://www.joecolantonio.com/12-open-source-api-testing-tools-rest-soap-services/) - joecolantonio (Lists popular tools - Globally) 
+  + [The Best Open Source API Testing Tools for 2025](https://testguild.com/12-open-source-api-testing-tools-rest-soap-services/#:~:text=Citrus%20Framework-,ZeroCode,-Katalon%20Studio) - joecolantonio (Lists popular tools - Globally) 
   + [Kafka Quick and Practical Testing](https://dzone.com/articles/a-quick-and-practical-example-of-kafka-testing) - 20min read for the 1st time, 5min for the next time
   + [Kafka Testing - Basics - What You Need to Know](https://dzone.com/articles/quick-overview-of-concepts-for-kafka-testing) - 10min Read
   + [Automated Testing of OAuth2 secured APIs](https://medium.com/@santhoshtpixler/oauth2-authentication-in-zerocode-8410f2083bad) - DZone 2min Read
