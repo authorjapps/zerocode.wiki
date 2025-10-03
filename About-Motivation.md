@@ -17,7 +17,7 @@ Zerocode intends to solve many other testing challenges such as:
 
 Motivation
 ===
-The motivation for the inception of `Zerocode` has roots in the country's one of the largest `Digital Transformation Project` which posed tough challenges to testing approach due to 
+The motivation for the inception of `Zerocode` has roots in the country's large `Digital Transformation Projects` which posed tough challenges to testing approach due to 
 
 * A large number of microservices being used to achieve various `workflows` based on REST APIs/JSON Payload
 * A large number of `data pipelines` to ingest various legacy system's data into the project’s `Big Data` store.
