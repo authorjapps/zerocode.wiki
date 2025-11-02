@@ -1,31 +1,34 @@
-Table of contents
-===
-   * [Minimum System Requirements](#minimum-system-requirements)
-   * [Steps](#steps)
-   * [An user-journey test scenario - example](#an-user-journey-test-scenario-example)
-   * [Try-at-home examples](#try-at-home-examples)
+# Getting Started Guide 🚀
 
-Minimum System Requirements
-===
-+ JDK 8 
-+ JUnit 4.12
-+ JUnit 5 (Supported for Load/Performance testing)
+A simple step-by-step guide to help you set up and run your first Zerocode test successfully.
 
-Also supported Java versions are:
-- Java 8
-- Java 11
-- Java 17
-- Jaav 21
-- Java 23
+---
 
-(See full list here [in the CI build](https://github.com/authorjapps/zerocode/issues/714#issuecomment-2933761190) status)
+## 📖 Table of Contents
+- [Minimum System Requirements](#minimum-system-requirements)
+- [Step 1: Add Dependencies](#step-1-add-dependencies)
+- [Step 2: Create a Scenario File (JSON/YAML)](#step-2-create-a-scenario-file-jsonyaml)
+- [Step 3: Define Environment Config](#step-3-define-environment-config)
+- [Step 4: Write and Run Your First Test](#step-4-write-and-run-your-first-test)
+- [Step 5: Verify Test Results](#step-5-verify-test-results)
+- [Example User Journey Test](#example-user-journey-test)
+- [Try It Yourself](#try-it-yourself)
 
+---
+## 🧩 Minimum System Requirements
+- **JDK:** 8 or higher (11, 17, 21, 23 supported)
+- **JUnit:** 4.12 or JUnit 5 (for load/performance testing)
 
-If you get error running on higher versions of Java/JDK, please raise an issue [here](https://github.com/authorjapps/zerocode/issues/new/choose)
+📘 For verified Java versions, see the [CI build matrix](https://github.com/authorjapps/zerocode/issues/714#issuecomment-2933761190).
 
-Steps
-===
-Add this maven dependencies in `test` scope which transitively brings in `JUnit` lib.
+💡 If you get errors on newer Java versions, please raise an issue [here](https://github.com/authorjapps/zerocode/issues/new/choose).
+
+---
+
+## 🧱 Step 1: Add Dependencies
+
+Add the following Maven dependency to your `pom.xml` under `test` scope:
+
 ```xml
 <dependency>
     <groupId>org.jsmart</groupId>
@@ -34,24 +37,11 @@ Add this maven dependencies in `test` scope which transitively brings in `JUnit`
     <scope>test</scope>
 </dependency>
 ```
-**Latest release: [1.3.x - Click me](https://search.maven.org/search?q=a:zerocode-tdd)** 🏹
+🔗 **Latest release:** [1.3.x - Click here](https://search.maven.org/search?q=a:zerocode-tdd)
 
-Then annotate your `JUnit` test method pointing to the JSON/YAML scenario-file as below via `@Scenario` and `run` as a JUnit test. That's it really!
+## 🧾 Step 2: Create a Scenario File (JSON/YAML)
 
-```java
-@TargetEnv("github_host.properties")
-@RunWith(ZeroCodeUnitRunner.class)
-public class JustHelloWorldTest {
-
-    @Test
-    @Scenario("helloworld/hello_world_scenario_happy_path.json")
-    public void testGet() throws Exception {
-
-    }
-}
-```
-Where, the `hello_world_scenario_happy_path.json` looks like below.
-
+**Example JSON Scenario:**
 ```javaScript
                           hello_world_scenario_happy_path.json
                           ------------------------------------
@@ -90,22 +80,9 @@ Where, the `hello_world_scenario_happy_path.json` looks like below.
 }
 ```
 
-the `github_host.properties` looks as below:
-```properties
-                       github_host.properties
-                       ----------------------
-web.application.endpoint.host=https://api.github.com
-web.application.endpoint.port=443
-web.application.endpoint.context=
-```
 
-***
-
-Or using YAML:
-```yml
-                       hello_world_scenario_happy_path.yaml
-                       ------------------------------------
-
+**YAML equivalent:** (optional -- use this if you prefeer YAML)
+```yaml
 scenarioName: Validate the GET api @@Richard              
 steps:
  -
@@ -129,26 +106,62 @@ steps:
     login: octocat
 ```
 
-Runner:
+## ⚙️ Step 3: Define Environment Config
+
+Create a file named `github_host.properties` with the following:
+
+```properties
+web.application.endpoint.host=https://api.github.com
+web.application.endpoint.port=443
+web.application.endpoint.context=
+```
+
+This defines your test environment — the base URL and connection details.
+
+
+---
+
+## 🧪 Step 4: Write and Run Your First Test
+
 ```java
 @TargetEnv("github_host.properties")
 @RunWith(ZeroCodeUnitRunner.class)
 public class JustHelloWorldTest {
 
     @Test
-    @Scenario("helloworld/hello_world_scenario_happy_path.yaml")
+    @Scenario("helloworld/hello_world_scenario_happy_path.json")
     public void testGet() throws Exception {
-
+        // No code needed — scenario file drives the test!
     }
 }
 ```
 
-An User-Journey Test Scenario Example
-===
-Visit this [User-Journey CRUD testing automation](https://github.com/authorjapps/zerocode/wiki/User-journey:-Create,-Update-and-GET-Employee-Details)
 
-Try-at-home examples
-===
+✅ Run this class as a **JUnit Test** — and see your first API test execute end-to-end.
 
-Clone or Download the [HelloWord](https://github.com/authorjapps/zerocode-hello-world) project, and follow the [Steps](https://github.com/authorjapps/zerocode-hello-world/blob/master/README.md)  to Run Hello World
+---
 
+## 📊 Step 5: Verify Test Results
+
+After running the test:
+- Check the JUnit console/log output for status.  
+- A report folder will be generated under `/target` (default).  
+- The detailed HTML report shows each step, request/response, and validation.
+
+---
+
+
+## 🧭 Example User Journey Test
+
+Explore the [User-Journey CRUD example](https://github.com/authorjapps/zerocode/wiki/User-journey:-Create,-Update-and-GET-Employee-Details) for more advanced end-to-end testing.
+
+---
+
+## 🧰 Try It Yourself
+
+Clone or download the [HelloWorld Project](https://github.com/authorjapps/zerocode-hello-world) and follow the README steps to run it locally.
+
+🎉 **Congratulations!** You’ve completed your first Zerocode API test!
+
+---
+© 2025 zerocode-tdd Project — All rights reserved.
