@@ -11,3 +11,5 @@ You may not need this schema often, you may need it only you are developing some
   ```
 
 - Note: you can use any other tool as well to validate a JSON scenario file against the Schema
+
+- Two starter templates live under [`core/src/test/resources/templates/`](core/src/test/resources/templates/): `example_scenario_1.json` (typical REST flow with two steps), and `example_scenario_2.json` (parameterized scenario with both `valueSource` and `csvSource`).
