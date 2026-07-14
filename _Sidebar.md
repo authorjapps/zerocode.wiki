@@ -33,6 +33,7 @@
 
 + Http Testing
   + [External JSON file content](https://github.com/authorjapps/zerocode/wiki/External-JSON-file-as-reusable-content)
+  + [External YAML file content / YAML step-reuse](https://github.com/authorjapps/zerocode/wiki/External-YAML-file-as-reusable-content)
   + [Env Switching - CI,DIT,SIT etc](https://github.com/authorjapps/zerocode/wiki/Switching-Environment-to-CI-DIT-SIT-UAT-for-Test-Suite-or-Regression-Pack)
   + [Sending "Content-Type": "application/x-www-form-urlencoded"](https://github.com/authorjapps/zerocode/wiki/application-x-www-form-urlencoded-urlencoded-with-KeyValue-params)
   + [Http max implicit delay and connection timeout](https://github.com/authorjapps/zerocode/wiki/HTTP-max-timeout-or-implicit-wait)
