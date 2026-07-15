@@ -1,1 +1,1 @@
-Visit the [Zerocode Documentation Site](https://zerocode-tdd.tddfy.com) for all things.
+Visit the [Zerocode Documentation Site](https://zerocode-tdd.tddfy.com) for all usages.
